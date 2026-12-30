@@ -152,7 +152,6 @@ Engineering, East West University**, under the supervision of:
 *East West University*
 
 **Semester:** Spring 2026\
-**Submission Date:** 22 April 2026
 
 ------------------------------------------------------------------------
 
