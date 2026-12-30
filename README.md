@@ -1,7 +1,7 @@
 # A Corporate Office Network
 
 A Cisco Packet Tracer-based corporate network simulation developed for
-**CSE405 -- Computer Networks** at **East West University**.
+**CSE405 (Computer Networks)** at **East West University**.
 
 The project models the network infrastructure of **GreenTech Solutions
 Ltd.**, connecting two office buildings---the **Head Office** and the
